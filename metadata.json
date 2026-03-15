@@ -1,0 +1,5 @@
+{
+  "name": "Image Forensics",
+  "description": "An advanced forensic tool to identify forged documents, cheques, bills, invoices, tickets and IDs using AI analysis. Provides confidence scores, heatmaps, and detailed breakdown of forgery indicators.",
+  "requestFramePermissions": []
+}
